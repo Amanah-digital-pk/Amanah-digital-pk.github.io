@@ -20,6 +20,8 @@ website:
     left: "© 2026 Amanah Digital"
     center: "Every service. Every city. Built on trust."
     right:
+      - href: mailto:contact@amanahdigital.pk
+        text: contact@amanahdigital.pk
       - href: privacy.qmd
         text: Privacy
       - href: terms.qmd

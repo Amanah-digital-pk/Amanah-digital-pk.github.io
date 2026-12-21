@@ -176,11 +176,13 @@ Amanah will establish a process for receiving a complaint, hearing both sides, p
 
 ## <span class="l-ur">تبدیلی اور رابطہ</span><span class="l-en">Changes and contact</span>
 
+<p><span class="l-ur">رابطہ:</span><span class="l-en">Contact:</span> <a href="mailto:contact@amanahdigital.pk" dir="ltr">contact@amanahdigital.pk</a></p>
+
 <div data-lang-block="ur">
-خدمت، قانون یا حفاظتی ضرورت بدلنے پر شرائط تبدیل کی جا سکتی ہیں۔ اہم تبدیلی ایپ یا ویب سائٹ پر واضح طور پر بتائی جائے گی۔ اصل صارفین کے اندراج سے پہلے کاروباری پتہ، رابطہ ای میل اور شکایت کا طریقہ یہاں شامل کیا جائے گا۔
+خدمت، قانون یا حفاظتی ضرورت بدلنے پر شرائط تبدیل کی جا سکتی ہیں۔ اہم تبدیلی ایپ یا ویب سائٹ پر واضح طور پر بتائی جائے گی۔ اصل صارفین کے اندراج سے پہلے کاروباری پتہ اور شکایت کا طریقہ یہاں شامل کیا جائے گا۔
 </div>
 <div data-lang-block="en" hidden>
-These terms may change as the service, law, or safety requirements develop. Important changes will be displayed clearly in the app or website. A business address, working contact email, and complaint route will be added before real-user onboarding.
+These terms may change as the service, law, or safety requirements develop. Important changes will be displayed clearly in the app or website. A business address and complaint route will be added before real-user onboarding.
 </div>
 :::
 :::

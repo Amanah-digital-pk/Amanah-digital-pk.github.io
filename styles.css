@@ -1695,3 +1695,26 @@ main.content.page-columns,
     margin: 0 !important;
   }
 }
+
+/* Keep the contact address readable in both language directions. */
+a[href="mailto:contact@amanahdigital.pk"] {
+  direction: ltr !important;
+  unicode-bidi: isolate;
+  font-family: Inter, Arial, sans-serif;
+  display: inline-block;
+  overflow-wrap: anywhere;
+}
+
+.cta-band a[href="mailto:contact@amanahdigital.pk"] { color: #fff; }
+
+footer.footer .nav-footer-right .footer-items {
+  padding-inline: 0 !important;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+footer.footer .footer-items .nav-item:has(a[href="mailto:contact@amanahdigital.pk"]) {
+  flex-basis: 100%;
+  margin-inline: 0;
+}

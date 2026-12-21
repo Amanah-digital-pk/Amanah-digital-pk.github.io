@@ -126,6 +126,8 @@ page-layout: full
 ## <span class="l-ur">أمانة ایپ دیکھیں</span><span class="l-en">Experience the Amanah App</span>
 
 <span class="l-ur">خدمات، نمونہ تعارف اور مرحلہ وار تصدیق کا طریقہ دیکھیں۔</span><span class="l-en">Browse services, explore demonstration profiles and see the two-stage verification journey.</span>
+
+<p><span class="l-ur">رابطہ:</span><span class="l-en">Contact:</span> <a href="mailto:contact@amanahdigital.pk" dir="ltr">contact@amanahdigital.pk</a></p>
 </div>
 
 <a class="btnx light" href="https://amanah-digital-pk.github.io/app/"><span class="l-ur">ایپ کھولیں</span><span class="l-en">Launch app</span></a>

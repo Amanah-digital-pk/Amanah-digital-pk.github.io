@@ -164,7 +164,9 @@ Some records may need to be retained for a limited period because of legal, paym
 ::: {.legal-contact}
 ### <span class="l-ur">رابطہ</span><span class="l-en">Contact</span>
 
-<span class="l-ur">اصل صارفین کے اندراج سے پہلے رازداری کے ذمہ دار فرد، مکمل کاروباری پتہ اور رابطہ ای میل یہاں شامل کیے جائیں گے۔</span><span class="l-en">A named privacy contact, full business address, and working email address will be added here before real-user onboarding.</span>
+<p><span class="l-ur">رازداری سے متعلق سوالات کے لیے رابطہ کریں:</span><span class="l-en">For privacy questions, contact:</span> <a href="mailto:contact@amanahdigital.pk" dir="ltr">contact@amanahdigital.pk</a></p>
+
+<span class="l-ur">اصل صارفین کے اندراج سے پہلے رازداری کے ذمہ دار فرد اور مکمل کاروباری پتہ یہاں شامل کیے جائیں گے۔</span><span class="l-en">A named privacy contact and full business address will be added here before real-user onboarding.</span>
 :::
 :::
 :::
