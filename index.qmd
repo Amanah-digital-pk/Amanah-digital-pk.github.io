@@ -11,20 +11,21 @@ page-layout: full
 # <span class="l-ur">ہر خدمت۔ ہر شہر۔ بنیاد اعتماد پر۔</span><span class="l-en">Every service. Every city. Built on trust.</span>
 
 <div data-lang-block="ur">
-<p class="hero-lead">أمانة گھرانوں اور اداروں کو تصدیق شدہ خدمت گاروں اور ہنرمند افراد سے جوڑتا ہے۔ اس میں گھریلو مدد، کاریگر، ڈرائیور، تیماردار، نرسیں اور گھر پر صحت کی دیکھ بھال شامل ہیں۔</p>
+<p class="hero-lead">أمانة کا مقصد گھرانوں اور اداروں کو حقیقی جانچ کے بعد خدمت گاروں اور ہنرمند افراد سے جوڑنا ہے۔ موجودہ ایپ صرف نمونہ ہے۔ اس میں گھریلو مدد، کاریگر، ڈرائیور، تیماردار، نرسیں اور گھر پر صحت کی دیکھ بھال شامل ہیں۔</p>
 </div>
 <div data-lang-block="en" hidden>
-<p class="hero-lead">Amanah connects households and organisations with verified professionals—from household support and skilled trades to drivers, caregivers and home healthcare.</p>
+<p class="hero-lead">Amanah aims to connect households and organisations with professionals after actual verification—from household support and skilled trades to drivers, caregivers and home healthcare. The current app is a demonstration.</p>
 </div>
 
 <div class="button-row">
-<a class="btnx primary" href="https://amanah-digital-pk.github.io/app/"><span class="l-ur">أمانة ایپ کھولیں</span><span class="l-en">Open Amanah App</span></a>
+<a class="btnx primary" href="https://amanahdigital.pk/app/"><span class="l-ur">أمانة ایپ کھولیں</span><span class="l-en">Open Amanah App</span></a>
 <a class="btnx secondary" href="services.html"><span class="l-ur">خدمات دیکھیں</span><span class="l-en">Explore services</span></a>
 </div>
 :::
 
 ::: {.hero-art}
-<img src="assets/illustrations/hero-passport.svg" alt="Amanah verification card">
+<img src="assets/illustrations/hero-passport.svg" alt="DEMO · AA — fictional trust passport">
+<p class="illustration-note"><bdi dir="ltr">DEMO · AA</bdi> · <span class="l-en">Fictional passport and statistics; no identity or phone checks have been completed.</span><span class="l-ur">فرضی پاسپورٹ اور اعداد و شمار؛ شناخت یا موبائل کی کوئی جانچ مکمل نہیں ہوئی۔</span></p>
 :::
 :::
 :::
@@ -35,10 +36,10 @@ page-layout: full
 ## <span class="l-ur">روزمرہ زندگی کے لیے قابلِ اعتماد مدد</span><span class="l-en">Trusted help for everyday life</span>
 
 <div data-lang-block="ur">
-<p>أمانة بڑے اور چھوٹے دونوں شہروں کے لیے بنایا گیا ہے۔ اندراج آسان ہے اور ضرورت کی خدمت تلاش کرنا بھی سیدھا اور واضح ہے۔</p>
+<p>أمانة بڑے اور چھوٹے دونوں شہروں کے لیے بنایا جا رہا ہے۔ آسان اندراج اور خدمت کی تلاش آئندہ کا مقصد ہیں؛ ابھی صرف نمونہ دیکھا جا سکتا ہے۔</p>
 </div>
 <div data-lang-block="en" hidden>
-<p>Amanah is designed for large metropolitan areas and smaller cities alike, with simple onboarding and accessible service discovery.</p>
+<p>Amanah is being designed for large metropolitan areas and smaller cities alike. Simple onboarding and accessible service discovery are planned; only the demonstration is available now.</p>
 </div>
 :::
 
@@ -64,7 +65,7 @@ page-layout: full
 
 ### <span class="l-ur">سفری سہولت</span><span class="l-en">Mobility</span>
 
-<span class="l-ur">تصدیق شدہ ڈرائیور اور گھر کی طے شدہ سفری ضروریات میں مدد۔</span><span class="l-en">Verified drivers and scheduled household transport support.</span>
+<span class="l-ur">مجوزہ: حقیقی جانچ کے بعد ڈرائیور اور گھر کی طے شدہ سفری ضروریات میں مدد۔</span><span class="l-en">Planned: drivers after actual checks and scheduled household transport support.</span>
 :::
 
 ::: {.card .service-card}
@@ -83,7 +84,7 @@ page-layout: full
 ::: {.section-head}
 ## <span class="l-ur">اعتماد ہماری بنیادی خدمت ہے</span><span class="l-en">Trust is the product—not an afterthought</span>
 
-<span class="l-ur">أمانة آسان اندراج کے بعد شناخت اور کام کی جانچ کو مرحلہ وار مضبوط بناتا ہے۔ ہر فرد کا کام کا ریکارڈ اس کے ساتھ رہتا ہے۔</span><span class="l-en">Amanah combines accessible onboarding with stronger verification as professionals build their work history.</span>
+<span class="l-ur">مجوزہ نظام میں آسان اندراج کے بعد شناخت اور کام کی جانچ مرحلہ وار مضبوط ہوگی۔ ہر فرد کا کام کا ریکارڈ اس کے ساتھ رہ سکے گا۔</span><span class="l-en">The planned model combines accessible onboarding with stronger verification as professionals build their work history. These checks are not active in the prototype.</span>
 :::
 
 ::: {.steps}
@@ -130,6 +131,6 @@ page-layout: full
 <p><span class="l-ur">رابطہ:</span><span class="l-en">Contact:</span> <a href="mailto:contact@amanahdigital.pk" dir="ltr">contact@amanahdigital.pk</a></p>
 </div>
 
-<a class="btnx light" href="https://amanah-digital-pk.github.io/app/"><span class="l-ur">ایپ کھولیں</span><span class="l-en">Launch app</span></a>
+<a class="btnx light" href="https://amanahdigital.pk/app/"><span class="l-ur">ایپ کھولیں</span><span class="l-en">Launch app</span></a>
 :::
 :::

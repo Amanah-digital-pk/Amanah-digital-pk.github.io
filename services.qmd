@@ -9,7 +9,7 @@ page-layout: full
 
 # <span class="l-ur">عملی خدمات، اعتماد کے ساتھ۔</span><span class="l-en">Practical services, organised around trust.</span>
 
-<p class="lead"><span class="l-ur">أمانة گھریلو ضرورت، ہنرمند کام، سفر اور دیکھ بھال کی خدمات ایک آسان جگہ پر مہیا کرتا ہے۔</span><span class="l-en">Amanah supports household needs, skilled work, mobility and care services through one simple platform.</span></p>
+<p class="lead"><span class="l-ur">أمانة کا مقصد گھریلو ضرورت، ہنرمند کام، سفر اور دیکھ بھال کی خدمات ایک آسان جگہ پر مہیا کرنا ہے۔ یہ مجوزہ اقسام ہیں، ابھی خدمات کی بکنگ دستیاب نہیں۔</span><span class="l-en">Amanah aims to support household needs, skilled work, mobility and care services through one simple platform. These are planned categories; service booking is not available.</span></p>
 :::
 :::
 
@@ -58,7 +58,7 @@ page-layout: full
 ### <span class="l-ur">کسی خدمت کی ضرورت ہے؟</span><span class="l-en">Looking for a service?</span>
 <span class="l-ur">خدمات اور نمونہ تعارف دیکھنے کے لیے أمانة ایپ کھولیں۔</span><span class="l-en">Continue to the Amanah App to browse services and demonstration profiles.</span>
 </div>
-<a class="btnx primary" href="https://amanah-digital-pk.github.io/app/"><span class="l-ur">أمانة ایپ کھولیں</span><span class="l-en">Open Amanah App</span></a>
+<a class="btnx primary" href="https://amanahdigital.pk/app/"><span class="l-ur">أمانة ایپ کھولیں</span><span class="l-en">Open Amanah App</span></a>
 :::
 :::
 :::

@@ -14,14 +14,14 @@ project:
 
 website:
   title: "Amanah Digital"
-  site-url: "https://amanah-digital-pk.github.io"
+  site-url: "https://amanahdigital.pk"
   favicon: assets/brand/amanah-mark-favicon.svg
   page-footer:
     left: "© 2026 Amanah Digital"
     center: "Every service. Every city. Built on trust."
     right:
       - href: mailto:contact@amanahdigital.pk
-        text: contact@amanahdigital.pk
+        text: '<span class="l-en">Contact:</span><span class="l-ur">رابطہ:</span> <bdi dir="ltr">contact@amanahdigital.pk</bdi>'
       - href: privacy.qmd
         text: Privacy
       - href: terms.qmd

@@ -9,12 +9,22 @@ page-layout: full
 
 # <span class="l-ur">تصدیق جو کام کے ریکارڈ کے ساتھ مضبوط ہوتی جائے۔</span><span class="l-en">Verification that grows with a professional's record.</span>
 
-<p class="lead"><span class="l-ur">أمانة میں پہلے آسان اندراج ہوتا ہے۔ اس کے بعد شناخت، سابقہ کام اور سفارشات کی جانچ سے اعتماد کا ریکارڈ مضبوط کیا جاتا ہے۔</span><span class="l-en">Amanah uses a two-stage model: accessible onboarding first, followed by stronger verification and portable work history.</span></p>
+<p class="lead"><span class="l-ur">مجوزہ نظام میں پہلے آسان اندراج ہوگا۔ اس کے بعد شناخت، سابقہ کام اور سفارشات کی حقیقی جانچ سے اعتماد کا ریکارڈ مضبوط ہوگا۔ یہ عمل ابھی فعال نہیں۔</span><span class="l-en">Amanah plans a two-stage model: accessible onboarding first, followed by actual verification and portable work history. These processes are not active yet.</span></p>
 :::
 :::
 
 ::: {.section}
 ::: {.wrap}
+## <span class="l-ur">حقیقی تعارف کی آئندہ حیثیتیں — ابھی فعال نہیں</span><span class="l-en">Future real-profile states — not active</span>
+
+<p><strong><span class="l-ur">اندراج شدہ — غیر تصدیق شدہ:</span><span class="l-en">Registered — unverified:</span></strong> <span class="l-ur">ای میل سے اندراج اور فہرست کی دستی منظوری، شناخت کی تصدیق نہیں ہوں گے۔</span><span class="l-en">Email registration and manual directory approval will not mean identity verification.</span></p>
+
+<p><strong><span class="l-ur">تصدیق شدہ — صرف حقیقی جانچ کے بعد:</span><span class="l-en">Verified — only after actual verification:</span></strong> <span class="l-ur">نشان صرف مجاز عملے کی نگرانی میں مکمل ہونے والی جانچ ظاہر کرے گا۔ کوئی نمونہ تعارف تصدیق شدہ نہیں۔</span><span class="l-en">A label will describe only checks actually completed and reviewed by authorised staff. No demonstration profile is verified.</span></p>
+
+## <span class="l-ur">مجوزہ طویل مدتی تصدیقی طریقہ</span><span class="l-en">Planned long-term verification journey</span>
+
+<p><span class="l-ur">ابتدائی حقیقی آزمائش میں ای میل سے اندراج مجوزہ ہے؛ موبائل پر یک وقتی کوڈ اور شناختی دستاویزات کی جانچ الگ قانونی اور حفاظتی منظوری تک بند رہیں گے۔</span><span class="l-en">The initial real-user pilot would use email registration; phone OTP and identity-document checks will remain disabled pending separate legal and security approval.</span></p>
+
 ::: {.steps}
 ::: {.step-card}
 <div class="step-number">1</div>

@@ -81,6 +81,6 @@ page-layout: full
 <span class="l-ur">عوامی نمونہ ایپ میں خدمات، پیشہ ورانہ تعارف اور مرحلہ وار اعتماد کا مجوزہ تجربہ دیکھیں۔</span><span class="l-en">Explore services, professional profiles and the planned staged-trust experience in the public prototype.</span>
 </div>
 
-<a class="btnx light" href="https://amanah-digital-pk.github.io/app/"><span class="l-ur">أمانة ایپ کھولیں</span><span class="l-en">Open Amanah App</span></a>
+<a class="btnx light" href="https://amanahdigital.pk/app/"><span class="l-ur">أمانة ایپ کھولیں</span><span class="l-en">Open Amanah App</span></a>
 :::
 :::
