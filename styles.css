@@ -1718,3 +1718,19 @@ footer.footer .footer-items .nav-item:has(a[href="mailto:contact@amanahdigital.p
   flex-basis: 100%;
   margin-inline: 0;
 }
+
+/* Translate the footer label while isolating the address. */
+footer.footer a[href="mailto:contact@amanahdigital.pk"] {
+  direction: inherit !important;
+  font-family: inherit;
+}
+
+footer.footer a[href="mailto:contact@amanahdigital.pk"] bdi {
+  direction: ltr !important;
+  display: inline-block;
+  font-family: Inter, Arial, sans-serif;
+}
+
+/* Shared prototype context and the fictional passport caption. */
+.prototype-notice{margin:16px auto;padding:14px 18px;border:1px dashed #a4b7ab;border-radius:12px;background:#f4f7f4;color:#35483d;font-size:.9rem;line-height:1.8}
+.illustration-note{margin:12px 0 0;padding:10px 14px;border:1px dashed #a4b7ab;border-radius:10px;background:#f4f7f4;color:#35483d;font-size:.85rem;line-height:1.8;text-align:start}
